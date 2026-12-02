@@ -1,0 +1,87 @@
+{
+  "title": "Common Ground",
+  "subtitle": "Hobbyists vs Lobbyists card game",
+  "titleLines": [
+    "Common",
+    "Ground"
+  ],
+  "appstate": true,
+  "course": "New Narrative Media and Gaming, Appalachian State University",
+  "team": [
+    "Matteo (ideation and prototyping, rules, roles and laws, balancing, card design, print files)",
+    "Raul (ideation and prototyping)",
+    "Emily (ideation and prototyping)"
+  ],
+  "scopeOfWork": [
+    "Game design",
+    "Card design",
+    "Game balancing",
+    "Playtesting",
+    "Print production"
+  ],
+  "toolsUsed": [
+    "Adobe Illustrator",
+    "Kongsberg cutting table"
+  ],
+  "details": "Common Ground is a social deduction card game for 5 to 10 players that takes about 45 to 60 minutes. A valley has just elected a new council of hobbyists: a Conservationist, a Green Energy engineer and an Urban Planner. Each cares deeply about the planet, and together they are supposed to replace the valley's old, industry-friendly laws. But the Valley Timber Company rigged the ballot, and one or two of the council members are secretly lobbyists. They look and talk like everyone else, and their job is to keep the saws running.\n\nThe twist is that the hobbyists cannot agree with each other either. There is only so much land, so a wind farm on the ridge helps the Green Energy player but hurts the Conservationist, and new homes at the edge of the forest help the Urban Planner but cost the other two. Every turn, three new laws are proposed, the table debates and votes once to throw one of them out, and the other two replace the old laws beneath them. At the end, everyone reveals their secret role and scores the laws that are in force.",
+  "media": "/",
+  "cover": "cover.jpg",
+  "figmaFile": "/",
+  "figmaPrototype": "/",
+  "notion": "/",
+  "mainColor": "#D8432E",
+  "secondaryColor": "#26272B",
+  "sections": [
+    {
+      "title": "Why I made Common Ground",
+      "text": "Hi, I'm Matteo, a senior exchange student at Appalachian State University. For my New Narrative Media and Gaming class, I worked with Raul and Emily to create Common Ground, **a social deduction card game about who gets to decide what happens to the land**. The three of us came up with the idea and built the first paper prototypes together. From there, I took the game to its final version: I wrote the rules, the roles and all of the laws, balanced the scores, designed every card in Illustrator and prepared the files for printing and cutting.\n\nI wanted players to feel how **frustrating it is when people who want the same thing still can't agree**. Everyone on the council wants a better planet, but the Conservationist wants the forest left alone, the Green Energy player wants turbines on the ridge, and the Urban Planner wants homes for young families. The lobbyist doesn't need to argue for the old laws; they only need the hobbyists to keep fighting. This topic is personal to me. **I feel strongly about the environment**, and it bothers me that some policies seem so obvious and still don't get through because of lobbyists. I wanted players to experience that from the inside: as a hobbyist who watches good laws fail, or as the lobbyist who quietly makes them fail. My inspiration came from hidden-role games, where the fun is in the bluffing and the suspicion rather than in the cards themselves."
+    },
+    {
+      "title": "The parts of the game",
+      "items": [
+        "Role cards: three hobbyists (Conservationist, Green Energy, Urban Planner) and the Lobbyist, each with a short persona and a secret goal. A second Lobbyist is added in 5-player games.",
+        "32 law cards: every law shows how many points it gives each role (LOBBY, CONS, GREEN, URBAN). The old timber laws favour the lobbyist, and the newer laws help one hobbyist while costing another.",
+        "20 Power cards: secret one-shot moves like Bribe, Wiretap, Filibuster and Accusation that a player keeps in their hand and plays when it hurts most.",
+        "The Deciding Vote card: before every turn, everyone points at the player they trust most, who then breaks ties.",
+        "Two How to Play cards, and card backs with a pattern made from the four role icons."
+      ],
+      "image": "photo-final-cards.jpg",
+      "alt": "The final printed law cards laid out on a table",
+      "caption": "The final law cards. Every card shows what it gives or costs each role."
+    },
+    {
+      "title": "The first prototype",
+      "image": "photo-prototype.jpg",
+      "alt": "A cardboard prototype board with handwritten law cards, a lobbyist role card and vote tokens",
+      "caption": "Our first cardboard prototype.",
+      "text": "I started with four personas and a set of laws, each one written to help one group and hurt another. Raul, Emily and I built the very first version out of cardboard: a board with spots for the laws in force and the proposed changes, handwritten law cards, a lobbyist role card and cut-out vote tokens."
+    },
+    {
+      "title": "Playtesting",
+      "image": "photo-playtest.jpg",
+      "alt": "Classmates playtesting Common Ground with small test prints of the law cards and cardboard vote tokens",
+      "caption": "An early playtest with small test prints and handmade vote tokens.",
+      "text": "**Our first playtest showed a big problem: there was almost no conflict.** Every new law was good for somebody and bad for nobody, so everyone simply voted for the best one and the lobbyist had nothing to hide behind. I fixed this in two steps. First, I added **minus numbers** to the new laws, so every law now costs someone points and there is always a reason to vote against it. Second, I added **Power cards**. We had briefly thought about chance cards, but ruled them out right away: a random event happens to everyone, nobody decides it, and nobody can be blamed for it. A Power card is a secret move that one player chooses to play, so every surprise has someone to blame. Getting all the new point values right would have needed far more playtests than we had time for, so **I used AI to check the balance** across all 32 laws and 20 Power cards, and saved our playtests for how the game felt."
+    },
+    {
+      "title": "Game day",
+      "image": "photo-gameday.jpg",
+      "alt": "Two players laughing while playing Common Ground with the final printed cards",
+      "caption": "Playing Common Ground with the final cards.",
+      "text": "On game day during Finals Week, we played Common Ground with our classmates. The game wasn't fully balanced yet, but **everyone had a lot of fun**, and the Power cards made for some of the most interesting moments of the day.\n\nIt also showed me what still needs work. The scores need more balancing, and the game **can miss a reason to fight**: as soon as someone votes against the grain, the table quickly figures out what they are. That makes players careful, while the game needs them to argue."
+    },
+    {
+      "title": "What I learned",
+      "text": "Through this project, I learned that **a game's rules are its story**: the personas set the scene, but the scores on the cards are what actually make players argue. If I did it again, I would **do a lot more playtesting**. AI helped me balance the numbers on paper, but only real players can show whether a law starts an argument, or whether the lobbyist can really hide."
+    },
+    {
+      "title": "Credits & sources",
+      "items": [
+        "Game concept and early prototypes: Matteo, Raul and Emily",
+        "Rules, roles, laws, Power cards, balancing, card design and print files: Matteo",
+        "Outside sources: none. All card art, icons and patterns were made in Adobe Illustrator for this project. No outside art or music was used.",
+        "AI use: I used Claude (Anthropic) for balancing. Testing every law's point values by hand would have taken far more playtests than this assignment allowed, so I had AI check the numbers against each other and suggest changes. The game idea, the rules and every design decision are our own."
+      ]
+    }
+  ]
+}
